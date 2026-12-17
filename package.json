@@ -2,7 +2,7 @@
   "name": "trufs",
   "version": "1.2.39",
   "description": "Trusty file methods.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/keift/trufs",
   "repository": "https://github.com/keift/trufs",
   "scripts": {
