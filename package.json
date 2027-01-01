@@ -4,10 +4,10 @@
   "description": "Trusty file methods.",
   "license": "MIT",
   "homepage": "https://github.com/keift/trufs",
-  "bugs": "https://github.com/keift/trufs/issues",
+  "repository": "https://github.com/keift/trufs",
   "scripts": {
-    "tests": "bun run lint && bun test",
-    "retouch": "bun run prettier",
+    "tests": "bun check && bun run lint && bun test",
+    "release": "bun run --check ./scripts/release_note.ts",
     "build": "tsdown",
     "lint": "eslint ./",
     "prettier": "prettier --write ./"
@@ -32,12 +32,7 @@
   "devDependencies": {
     "prettier": "latest",
     "rulint": "latest",
-    "tsdown": "latest",
-    "unrun": "latest"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/keift/trufs"
+    "tsdown": "latest"
   },
   "keywords": [
     "fs",
