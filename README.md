@@ -18,27 +18,15 @@
   <img src="https://img.shields.io/npm/unpacked-size/trufs?label=size&color=00bc7d"/>
 </div>
 
-## Contents
-
-- [About](#about)
-- [Features](#features)
-- [Installation](#installation)
-- [Documentation](#documentation)
-  - [Tree](#tree)
-  - [Import](#import)
-  - [Methods](#methods)
-  - [Types](#types)
-
 ## About
 
 Trusty file methods.
 
 ## Features
 
-- Respects CommonJS
-- Secure with [Atomically](https://github.com/fabiospampinato/atomically)
-- Functional with [FS Extra](https://github.com/jprichardson/node-fs-extra)
-- Stable with [Graceful FS](https://github.com/isaacs/node-graceful-fs)
+- Secure with [Atomically](https://github.com/fabiospampinato/atomically).
+- Functional with [FS Extra](https://github.com/jprichardson/node-fs-extra).
+- Stable with [Graceful FS](https://github.com/isaacs/node-graceful-fs).
 
 ## Installation
 
